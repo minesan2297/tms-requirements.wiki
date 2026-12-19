@@ -6,11 +6,11 @@ Ma trận truy vết hai chiều (**NEED → FEAT → UC → SUPL**) cho dự á
 
 | REQ ID | NEED | FEAT | UC | SUPL | Status | Sprint |
 |--------|------|------|----|------|--------|--------|
-| [#8](https://github.com/minesan2297/tms-requirements/issues/8) | NEED-01 | --- | --- | --- | Backlog | Phase 1 — MVP |
-| [#9](https://github.com/minesan2297/tms-requirements/issues/9) | NEED-02 | --- | --- | --- | In Analysis | Phase 2 — Enhanced |
-| [#5](https://github.com/minesan2297/tms-requirements/issues/5) | NEED-01 | FEAT-01 | --- | --- | Specified | Phase 1 — MVP |
-| [#6](https://github.com/minesan2297/tms-requirements/issues/6) | NEED-01 | FEAT-02 | --- | --- | In Analysis | Phase 1 — MVP |
-| [#7](https://github.com/minesan2297/tms-requirements/issues/7) | NEED-01 | FEAT-04 | --- | --- | Specified | Phase 1 — MVP |
+| [#8](https://github.com/minesan2297/tms-requirements/issues/8) | NEED-01 | --- | --- | --- | Backlog | Sprint 0 (Phase 1 — MVP) |
+| [#9](https://github.com/minesan2297/tms-requirements/issues/9) | NEED-02 | --- | --- | --- | In Analysis | Sprint 0 (Phase 2 — Enhanced) |
+| [#5](https://github.com/minesan2297/tms-requirements/issues/5) | NEED-01 | FEAT-01 | --- | --- | Specified | Sprint 1 (Phase 1 — MVP) |
+| [#6](https://github.com/minesan2297/tms-requirements/issues/6) | NEED-01 | FEAT-02 | --- | --- | In Analysis | Sprint 1 (Phase 1 — MVP) |
+| [#7](https://github.com/minesan2297/tms-requirements/issues/7) | NEED-01 | FEAT-04 | --- | --- | Specified | Sprint 1 (Phase 1 — MVP) |
 | [#1](https://github.com/minesan2297/tms-requirements/issues/1) | NEED-01 | FEAT-01 | UC-DK-01 | --- | Specified | Sprint 1 (Phase 1 — MVP) |
 | [#2](https://github.com/minesan2297/tms-requirements/issues/2) | NEED-01 | FEAT-01 | UC-DK-02 | --- | Specified | Sprint 1 (Phase 1 — MVP) |
 | [#3](https://github.com/minesan2297/tms-requirements/issues/3) | NEED-01, NEED-02 | FEAT-01 | UC-DK-03 | --- | Done (PR [#10](https://github.com/minesan2297/tms-requirements/pull/10)) | Sprint 2 (Phase 2 — Enhanced) |
